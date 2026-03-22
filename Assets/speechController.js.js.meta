@@ -1,0 +1,40 @@
+- !<AssetImportMetadata/6f753c03-8cca-47ae-a329-e73fd692abf8>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 1187610d-5bf3-47f6-8e10-81f358e5a141
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 1187610d-5bf3-47f6-8e10-81f358e5a141
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 74af2682-50be-49c8-99ca-3dd11d939ef1
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/74af2682-50be-49c8-99ca-3dd11d939ef1>
+  SvgIcon: ""
+  Description: ""
+  InternalVersion: 0
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: f7c41d24-9dd9-4027-9143-f839c3f5474c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    speechOutputText: false
+    speechRecognitionModel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - speechRecognitionModel: !<reference.ObjectDetectionModel> 00000000-0000-0000-0000-000000000000
+      speechOutputText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
